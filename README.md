@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="xeyaro — Android, jaringan, open source" width="100%"/>
+<img src="assets/banner-v2.svg" alt="xeyaro — Android, jaringan, open source" width="100%"/>
 
-<img src="assets/typing.svg" alt="Membangun aplikasi Android native · menghubungkan jaringan ke mobile · clean-room tanpa iklan · teruji di perangkat asli" width="72%"/>
+<img src="assets/typing-v2.svg" alt="Membangun aplikasi Android native · menghubungkan jaringan ke mobile · clean-room tanpa iklan · teruji di perangkat asli" width="72%"/>
 
 
 **Pengembang Android · Perangkat jaringan · Open source**
