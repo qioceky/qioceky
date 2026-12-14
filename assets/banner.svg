@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="xeyaro — Android, jaringan, open source">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset=".55" stop-color="#171233"/>
+      <stop offset="1" stop-color="#062a2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#818cf8"/>
+      <stop offset=".5" stop-color="#c084fc"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#6366f1" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#14b8a6" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#ffffff" fill-opacity=".13"/>
+    </pattern>
+    <clipPath id="round"><rect width="1200" height="320" rx="24"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#dots)"/>
+
+    <circle cx="180" cy="60" r="260" fill="url(#orb1)">
+      <animate attributeName="cx" values="180;260;180" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="60;110;60" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1040" cy="280" r="280" fill="url(#orb2)">
+      <animate attributeName="cx" values="1040;950;1040" dur="17s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="280;220;280" dur="17s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- terminal dots -->
+    <circle cx="48" cy="44" r="7" fill="#f87171" fill-opacity=".9"/>
+    <circle cx="76" cy="44" r="7" fill="#fbbf24" fill-opacity=".9"/>
+    <circle cx="104" cy="44" r="7" fill="#34d399" fill-opacity=".9"/>
+    <text x="132" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#94a3b8">~/qioceky — bengkel, bukan etalase</text>
+
+    <text x="600" y="128" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" letter-spacing="7" fill="#a5b4fc">ANDROID · JARINGAN · OPEN SOURCE</text>
+    <text x="600" y="212" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="92" font-weight="800" letter-spacing="-2" fill="#ffffff">xeyaro</text>
+    <rect x="520" y="236" width="160" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="600" y="278" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="21" fill="#cbd5e1">Software kecil yang menyelesaikan masalah nyata.</text>
+
+    <!-- wave bottom -->
+    <path d="M0 296 C 200 272, 360 318, 600 298 C 840 278, 1000 316, 1200 292 L1200 320 L0 320 Z" fill="url(#accent)" fill-opacity=".22"/>
+    <path d="M0 308 C 220 290, 420 322, 640 306 C 860 290, 1020 320, 1200 304 L1200 320 L0 320 Z" fill="url(#accent)" fill-opacity=".35"/>
+  </g>
+  <rect width="1198" height="318" x="1" y="1" rx="23" fill="none" stroke="#ffffff" stroke-opacity=".14"/>
+</svg>

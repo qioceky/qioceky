@@ -1,12 +1,10 @@
 <div align="center">
 
-<sub>A N D R O I D &nbsp;·&nbsp; J A R I N G A N &nbsp;·&nbsp; O P E N &nbsp; S O U R C E</sub>
+<img src="assets/banner.svg" alt="xeyaro — Android, jaringan, open source" width="100%"/>
 
-# xeyaro
+<br><br>
 
-### Membangun software kecil yang menyelesaikan masalah nyata.
-
-Tanpa iklan. Tanpa pelacak. Tanpa ribet.<br>
+**Tanpa iklan. Tanpa pelacak. Tanpa ribet.**<br>
 Dibangun bertahap, diuji di perangkat asli, dan dirilis terbuka.
 
 <br>
@@ -19,9 +17,9 @@ Dibangun bertahap, diuji di perangkat asli, dan dirilis terbuka.
 
 </div>
 
----
+<div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
 
-## Cerita di balik akun ini
+## 📖 Cerita di balik akun ini
 
 Akun ini bukan etalase. Ini bengkel.
 
@@ -41,7 +39,9 @@ punya satu tugas yang jelas: mengelola jaringan dari saku, membuka tunnel yang
 aman, membantu belajar, merawat tanaman, sampai menjalankan server langsung
 dari HP. Kecil, fokus, dan selesai.
 
-## Yang saya kerjakan
+<div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
+
+## 🧭 Yang saya kerjakan
 
 | Bidang | Ceritanya |
 | --- | --- |
@@ -50,7 +50,9 @@ dari HP. Kecil, fokus, dan selesai.
 | **Alat bantu harian** | Software untuk belajar, bertani, dan bekerja, dirancang dari kebutuhan nyata di sekitar saya |
 | **Eksperimen sistem** | Multi-akun terisolasi, jendela mengambang, server lokal — menguji sejauh mana Android bisa didorong tanpa root |
 
-## Prinsip
+<div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
+
+## 🧱 Prinsip
 
 **01 — Clean-room.** Terinspirasi boleh, menjiplak tidak. Setiap remake ditulis
 ulang dari pemahaman, bukan dari kode orang lain.
@@ -67,7 +69,15 @@ bisa diperiksa dan diunduh siapa saja.
 **05 — Bahasa sendiri.** Antarmuka dan dokumentasi ditulis dalam Bahasa Indonesia,
 untuk pengguna di sini.
 
-## Stack
+<div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
+
+## 🛠️ Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=kotlin,java,android,linux,githubactions,ts,bash&theme=dark" alt="Kotlin, Java, Android, Linux, GitHub Actions, TypeScript, Bash"/>
+
+</div>
 
 ```yaml
 bahasa:    [Kotlin, Java, Shell, TypeScript]
@@ -76,7 +86,7 @@ jaringan:  [MikroTik RouterOS, WireGuard, SSH, Xray, Tailscale]
 prinsip:   [clean-room, no-ads, no-tracking, field-tested]
 ```
 
----
+<div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
 
 <div align="center">
 
@@ -85,3 +95,5 @@ prinsip:   [clean-room, no-ads, no-tracking, field-tested]
 <sub>Semua yang publik ada di tab <b>Repositories</b> · bug dan saran lewat <b>Issues</b> di repo terkait</sub>
 
 </div>
+
+<img src="assets/footer.svg" alt="" width="100%"/>
