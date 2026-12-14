@@ -4,8 +4,10 @@
 
 <br><br>
 
-**Tanpa iklan. Tanpa pelacak. Tanpa ribet.**<br>
-Dibangun bertahap, diuji di perangkat asli, dan dirilis terbuka.
+**Pengembang Android · Perangkat jaringan · Open source**
+
+Membangun perangkat lunak yang ringan, jujur, dan selesai —
+tanpa iklan, tanpa pelacak, dan teruji di perangkat asli.
 
 <br>
 
@@ -19,59 +21,74 @@ Dibangun bertahap, diuji di perangkat asli, dan dirilis terbuka.
 
 <div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
 
-## 📖 Cerita di balik akun ini
+## 01 — Tentang
 
-Akun ini bukan etalase. Ini bengkel.
+Akun ini adalah bengkel, bukan etalase.
 
-Hampir semua yang ada di sini berawal dari rasa penasaran yang sederhana:
-*aplikasi ini sebenarnya bekerja bagaimana, sih?* Dari situ saya membedah,
-memahami logikanya, lalu membangun ulang versi saya sendiri dari nol —
-clean-room, tanpa menyalin kode atau aset siapa pun.
+Setiap repositori di sini berawal dari pertanyaan yang sama: *bagaimana sebenarnya
+perangkat lunak ini bekerja?* Pertanyaan itu dijawab dengan membedah, memahami
+logikanya, lalu membangun ulang versi sendiri dari nol — secara clean-room, tanpa
+menyalin kode maupun aset pihak lain.
 
-Sebagian besar pekerjaan itu lahir dari satu HP Android. HP yang sama dipakai
-untuk menguji hasilnya di lapangan: memasang build terbaru, menangkap bug dari
-screenshot, membaca log crash, lalu memperbaikinya di hari yang sama. GitHub
-menjadi tempat semuanya tinggal — kode, proses build, sampai rilis yang bisa
-diunduh siapa saja.
+Sebagian besar pekerjaan dikembangkan dan diuji langsung dari perangkat Android:
+memasang build terbaru, menelusuri bug dari laporan dan log, lalu merilis
+perbaikannya secara terbuka. GitHub menjadi satu-satunya rumah bagi proses itu —
+kode sumber, pipeline build, hingga rilis yang dapat diunduh dan diperiksa siapa pun.
 
-Hasilnya bukan satu aplikasi besar, melainkan banyak alat kecil yang masing-masing
-punya satu tugas yang jelas: mengelola jaringan dari saku, membuka tunnel yang
-aman, membantu belajar, merawat tanaman, sampai menjalankan server langsung
-dari HP. Kecil, fokus, dan selesai.
+Hasilnya bukan satu aplikasi besar, melainkan rangkaian alat kecil dengan tugas
+yang terdefinisi jelas: mengelola jaringan dari saku, membuka koneksi yang aman,
+mendampingi proses belajar, membantu pekerjaan pertanian, hingga menjalankan
+layanan server langsung dari ponsel.
 
-<div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
-
-## 🧭 Yang saya kerjakan
-
-| Bidang | Ceritanya |
+| | |
 | --- | --- |
-| **Aplikasi Android** | Native Kotlin dan Java, antarmuka Bahasa Indonesia, ringan di HP kelas menengah |
-| **Jaringan & tunnel** | Router, VPN, SSH, dan protokol yang biasanya hanya bisa diakses dari desktop — dibawa ke mobile |
-| **Alat bantu harian** | Software untuk belajar, bertani, dan bekerja, dirancang dari kebutuhan nyata di sekitar saya |
-| **Eksperimen sistem** | Multi-akun terisolasi, jendela mengambang, server lokal — menguji sejauh mana Android bisa didorong tanpa root |
+| **Fokus** | Aplikasi Android native dan perangkat jaringan |
+| **Pendekatan** | Clean-room, bertahap, teruji di lapangan |
+| **Rilis** | Terbuka melalui GitHub Actions dan GitHub Releases |
+| **Bahasa** | Antarmuka dan dokumentasi Bahasa Indonesia |
+| **Komitmen** | Tanpa iklan, tanpa pelacak, tanpa fitur bayangan |
 
 <div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
 
-## 🧱 Prinsip
+## 02 — Bidang keahlian
 
-**01 — Clean-room.** Terinspirasi boleh, menjiplak tidak. Setiap remake ditulis
-ulang dari pemahaman, bukan dari kode orang lain.
-
-**02 — Tanpa iklan, tanpa pelacak.** Aplikasi dibuat untuk dipakai, bukan untuk
-memonetisasi penggunanya.
-
-**03 — Terbukti di lapangan.** Fitur dianggap selesai setelah jalan di perangkat
-asli, bukan hanya karena build-nya hijau.
-
-**04 — Rilis terbuka.** Build dan rilis berjalan lewat GitHub Actions; hasilnya
-bisa diperiksa dan diunduh siapa saja.
-
-**05 — Bahasa sendiri.** Antarmuka dan dokumentasi ditulis dalam Bahasa Indonesia,
-untuk pengguna di sini.
+| Bidang | Cakupan |
+| --- | --- |
+| **Pengembangan Android** | Kotlin dan Java native; antarmuka modern yang ringan di perangkat kelas menengah |
+| **Jaringan & konektivitas** | Router, VPN, SSH, dan protokol infrastruktur yang dibawa ke pengalaman mobile |
+| **Perangkat produktivitas** | Aplikasi pendamping belajar, pertanian, dan pekerjaan harian berbasis kebutuhan nyata |
+| **Rekayasa sistem** | Isolasi multi-akun, jendela mengambang, dan layanan lokal — memaksimalkan Android tanpa root |
 
 <div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
 
-## 🛠️ Stack
+## 03 — Alur kerja
+
+```text
+Riset  →  Rancang  →  Bangun  →  Uji lapangan  →  Rilis terbuka  →  Iterasi
+```
+
+1. **Riset** — memahami masalah dan cara kerja sistem yang sudah ada.
+2. **Rancang** — menyusun spesifikasi dan daftar revisi sebelum menulis kode.
+3. **Bangun** — implementasi bertahap dengan build otomatis di setiap perubahan.
+4. **Uji lapangan** — verifikasi pada perangkat asli, bukan hanya lolos kompilasi.
+5. **Rilis terbuka** — changelog terstruktur dan artefak yang dapat diverifikasi.
+6. **Iterasi** — laporan bug ditelusuri ke akar masalah, lalu diperbaiki pada rilis berikutnya.
+
+<div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
+
+## 04 — Prinsip
+
+| Prinsip | Makna |
+| --- | --- |
+| **Clean-room** | Terinspirasi diperbolehkan; menjiplak tidak. Setiap karya ditulis ulang dari pemahaman. |
+| **Tanpa iklan & pelacak** | Aplikasi dibuat untuk digunakan, bukan untuk memonetisasi penggunanya. |
+| **Terbukti di lapangan** | Fitur dinyatakan selesai setelah berjalan di perangkat asli. |
+| **Transparan** | Kode, proses build, dan rilis dapat diperiksa publik. |
+| **Bahasa sendiri** | Dokumentasi dan antarmuka ditulis untuk pengguna Indonesia. |
+
+<div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
+
+## 05 — Teknologi
 
 <div align="center">
 
@@ -90,9 +107,10 @@ prinsip:   [clean-room, no-ads, no-tracking, field-tested]
 
 <div align="center">
 
-> Software yang baik itu kecil, jujur, dan selesai.
+> Perangkat lunak yang baik itu kecil, jujur, dan selesai.
 
-<sub>Semua yang publik ada di tab <b>Repositories</b> · bug dan saran lewat <b>Issues</b> di repo terkait</sub>
+Seluruh karya publik tersedia di tab **Repositories**.<br>
+Laporan bug dan usulan fitur silakan disampaikan melalui **Issues** pada repositori terkait.
 
 </div>
 
