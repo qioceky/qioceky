@@ -7,7 +7,7 @@
     </linearGradient>
   </defs>
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" font-weight="600" text-anchor="middle" fill="url(#tg)">
-    <text x="450" y="34" opacity="0">Membangun aplikasi Android native
+    <text x="450" y="34">Membangun aplikasi Android native
       <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.06;.22;.28;1" dur="12s" repeatCount="indefinite"/>
     </text>
     <text x="450" y="34" opacity="0">Menghubungkan jaringan ke mobile
@@ -20,7 +20,4 @@
       <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.75;.81;.94;1" dur="12s" repeatCount="indefinite"/>
     </text>
   </g>
-  <rect x="852" y="14" width="10" height="26" rx="2" fill="#c084fc">
-    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
-  </rect>
 </svg>

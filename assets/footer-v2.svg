@@ -6,7 +6,7 @@
       <stop offset="1" stop-color="#14b8a6"/>
     </linearGradient>
   </defs>
-  <path d="M0 46 C 180 10, 340 78, 600 44 C 860 10, 1020 76, 1200 40 L1200 90 L0 90 Z" fill="url(#wave)" fill-opacity=".28"/>
-  <path d="M0 62 C 200 34, 380 86, 620 58 C 860 32, 1030 82, 1200 56 L1200 90 L0 90 Z" fill="url(#wave)" fill-opacity=".55"/>
+  <path d="M0 46 C 180 10, 340 78, 600 44 C 860 10, 1020 76, 1200 40 L1200 90 L0 90 Z" fill="url(#wave)" fill-opacity=".45"/>
+  <path d="M0 62 C 200 34, 380 86, 620 58 C 860 32, 1030 82, 1200 56 L1200 90 L0 90 Z" fill="url(#wave)" fill-opacity=".75"/>
   <path d="M0 78 C 240 58, 440 92, 680 74 C 900 58, 1060 88, 1200 72 L1200 90 L0 90 Z" fill="url(#wave)"/>
 </svg>
