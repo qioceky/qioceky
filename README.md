@@ -117,6 +117,10 @@ prinsip:   [clean-room, no-ads, no-tracking, field-tested]
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=qioceky&show_icons=true&hide_border=true&bg_color=0b1020&title_color=a5b4fc&icon_color=c084fc&text_color=cbd5e1&ring_color=2dd4bf" alt="Statistik GitHub qioceky"/>
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=qioceky&layout=compact&hide_border=true&bg_color=0b1020&title_color=a5b4fc&text_color=cbd5e1" alt="Bahasa pemrograman terbanyak qioceky"/>
 
+<br><br>
+
+<img src="https://raw.githubusercontent.com/qioceky/qioceky/output/github-contribution-grid-snake.svg" alt="Ular kontribusi qioceky" width="100%"/>
+
 </div>
 
 <div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
