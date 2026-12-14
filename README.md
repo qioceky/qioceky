@@ -2,7 +2,8 @@
 
 <img src="assets/banner.svg" alt="xeyaro — Android, jaringan, open source" width="100%"/>
 
-<br><br>
+<img src="assets/typing.svg" alt="Membangun aplikasi Android native · menghubungkan jaringan ke mobile · clean-room tanpa iklan · teruji di perangkat asli" width="72%"/>
+
 
 **Pengembang Android · Perangkat jaringan · Open source**
 
@@ -16,6 +17,10 @@ tanpa iklan, tanpa pelacak, dan teruji di perangkat asli.
 ![Android](https://img.shields.io/badge/Android-111111?style=for-the-badge&logo=android&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/Actions-111111?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=white)
+
+![Profile views](https://komarev.com/ghpvc/?username=qioceky&style=for-the-badge&color=6366f1&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/qioceky?style=for-the-badge&color=a855f7&labelColor=111111&logo=github&logoColor=white)
+![Repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fqioceky&query=%24.public_repos&style=for-the-badge&color=14b8a6&labelColor=111111&label=REPOSITORIES&logo=github&logoColor=white)
 
 </div>
 
@@ -102,6 +107,17 @@ platform:  [Android, Linux, GitHub Actions]
 jaringan:  [MikroTik RouterOS, WireGuard, SSH, Xray, Tailscale]
 prinsip:   [clean-room, no-ads, no-tracking, field-tested]
 ```
+
+<div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
+
+## 06 — Aktivitas
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=qioceky&show_icons=true&hide_border=true&bg_color=0b1020&title_color=a5b4fc&icon_color=c084fc&text_color=cbd5e1&ring_color=2dd4bf" alt="Statistik GitHub qioceky"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=qioceky&layout=compact&hide_border=true&bg_color=0b1020&title_color=a5b4fc&text_color=cbd5e1" alt="Bahasa pemrograman terbanyak qioceky"/>
+
+</div>
 
 <div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
 
