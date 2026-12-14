@@ -120,9 +120,9 @@ prinsip:   [clean-room, no-ads, no-tracking, field-tested]
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qioceky/qioceky/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/qioceky/qioceky/output/github-contribution-grid-snake.svg"/>
-  <img src="https://raw.githubusercontent.com/qioceky/qioceky/output/github-contribution-grid-snake.svg" alt="Ular kontribusi qioceky" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qioceky/qioceky/output/github-contribution-grid-snake-dark-v2.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/qioceky/qioceky/output/github-contribution-grid-snake-v2.svg"/>
+  <img src="https://raw.githubusercontent.com/qioceky/qioceky/output/github-contribution-grid-snake-v2.svg" alt="Ular kontribusi qioceky" width="100%"/>
 </picture>
 
 </div>

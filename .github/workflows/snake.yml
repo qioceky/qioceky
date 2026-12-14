@@ -21,8 +21,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github&color_snake=216e39
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=3fb950
+            dist/github-contribution-grid-snake-v2.svg?palette=github&color_snake=ea580c
+            dist/github-contribution-grid-snake-dark-v2.svg?palette=github-dark&color_snake=fb923c
 
       - name: Terbitkan ke branch output
         uses: crazy-max/ghaction-github-pages@v4
